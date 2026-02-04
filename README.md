@@ -7,7 +7,7 @@
 ---
 
 ## 🔹 About Me  
-- Computer Science graduate focused on becoming a Software Developer.  
+- Computer Science Engineering graduate focused on becoming a Software Developer.  
 - Strong foundation in Java, Python, SQL, and Web Technologies.  
 - Interested in Backend Development and real-world problem solving.  
 - I regularly practice coding and upload projects to GitHub.  
@@ -43,6 +43,13 @@
 To become a Software Developer and contribute to building scalable and reliable software solutions.
 
 ---
+
+## 🔹 Interests & Hobbies  
+- Sketching and traditional art  
+- UI/UX design and exploring creative layouts  
+- Coding practice and learning new technologies  
+- Solving programming challenges
+-  
 
 ## 📫 Connect With Me  
 - GitHub: https://github.com/Pratheeshasanil  
